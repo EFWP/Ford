@@ -1,0 +1,6732 @@
+{
+  "verification_cik": "0001821685",
+  "verification_form_counts": {
+    "15-15D": 1,
+    "10-D": 48,
+    "ABS-EE": 51,
+    "10-K": 4,
+    "10-D/A": 1,
+    "8-K": 3,
+    "424B5": 1,
+    "FWP": 2,
+    "305B2": 1,
+    "424H": 1,
+    "ABS-15G": 1
+  },
+  "window_quarters": [
+    [
+      2026,
+      2
+    ],
+    [
+      2026,
+      1
+    ],
+    [
+      2025,
+      4
+    ],
+    [
+      2025,
+      3
+    ]
+  ],
+  "us_auto_trusts": [
+    {
+      "cik": "1946472",
+      "entity": "ALLY AUTO RECEIVABLES TRUST 2022-2",
+      "filings": 11,
+      "first": "2025-07-17",
+      "last": "2026-05-20",
+      "sponsor": "Ally",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1954336",
+      "entity": "ALLY AUTO RECEIVABLES TRUST 2022-3",
+      "filings": 11,
+      "first": "2025-07-17",
+      "last": "2026-05-20",
+      "sponsor": "Ally",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1980826",
+      "entity": "ALLY AUTO RECEIVABLES TRUST 2023-1",
+      "filings": 11,
+      "first": "2025-07-17",
+      "last": "2026-05-20",
+      "sponsor": "Ally",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2010413",
+      "entity": "ALLY AUTO RECEIVABLES TRUST 2024-1",
+      "filings": 11,
+      "first": "2025-07-17",
+      "last": "2026-05-20",
+      "sponsor": "Ally",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2087070",
+      "entity": "ALLY AUTO RECEIVABLES TRUST 2025- 1",
+      "filings": 9,
+      "first": "2025-09-30",
+      "last": "2026-05-20",
+      "sponsor": "Ally",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1922474",
+      "entity": "Ally Auto Receivables Trust 2022-1",
+      "filings": 8,
+      "first": "2025-07-17",
+      "last": "2026-02-19",
+      "sponsor": "Ally",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2035124",
+      "entity": "Ally Auto Receivables Trust 2024-2",
+      "filings": 11,
+      "first": "2025-07-17",
+      "last": "2026-05-20",
+      "sponsor": "Ally",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2111835",
+      "entity": "Ally Auto Receivables Trust 2026-1",
+      "filings": 4,
+      "first": "2026-02-24",
+      "last": "2026-05-20",
+      "sponsor": "Ally",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1991884",
+      "entity": "BMW Vehicle Lease Trust 2023-2",
+      "filings": 7,
+      "first": "2025-07-01",
+      "last": "2026-01-08",
+      "sponsor": "BMW",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2006654",
+      "entity": "BMW Vehicle Lease Trust 2024-1",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-05-04",
+      "sponsor": "BMW",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2033494",
+      "entity": "BMW Vehicle Lease Trust 2024-2",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-05-04",
+      "sponsor": "BMW",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2069400",
+      "entity": "BMW Vehicle Lease Trust 2025-1",
+      "filings": 10,
+      "first": "2025-08-06",
+      "last": "2026-05-04",
+      "sponsor": "BMW",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2085172",
+      "entity": "BMW Vehicle Lease Trust 2025-2",
+      "filings": 8,
+      "first": "2025-09-30",
+      "last": "2026-05-04",
+      "sponsor": "BMW",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2119372",
+      "entity": "BMW Vehicle Lease Trust 2026-1",
+      "filings": 2,
+      "first": "2026-04-08",
+      "last": "2026-04-08",
+      "sponsor": "BMW",
+      "product": "auto lease"
+    },
+    {
+      "cik": "1921318",
+      "entity": "BMW Vehicle Owner Trust 2022-A",
+      "filings": 9,
+      "first": "2025-07-01",
+      "last": "2026-03-06",
+      "sponsor": "BMW",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1979860",
+      "entity": "BMW Vehicle Owner Trust 2023-A",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-05-04",
+      "sponsor": "BMW",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2021594",
+      "entity": "BMW Vehicle Owner Trust 2024-A",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-05-04",
+      "sponsor": "BMW",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2049336",
+      "entity": "BMW Vehicle Owner Trust 2025-A",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-05-04",
+      "sponsor": "BMW",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1133438",
+      "entity": "Capital One Auto Receivables LLC",
+      "filings": 65,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Capital One",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1885053",
+      "entity": "Capital One Prime Auto Receivables Trust 2021-1",
+      "filings": 2,
+      "first": "2025-07-15",
+      "last": "2025-08-15",
+      "sponsor": "Capital One",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1924168",
+      "entity": "Capital One Prime Auto Receivables Trust 2022-1",
+      "filings": 10,
+      "first": "2025-07-15",
+      "last": "2026-04-15",
+      "sponsor": "Capital One",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1936748",
+      "entity": "Capital One Prime Auto Receivables Trust 2022-2",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Capital One",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1951264",
+      "entity": "Capital One Prime Auto Receivables Trust 2023-1",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Capital One",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1992483",
+      "entity": "Capital One Prime Auto Receivables Trust 2023-2",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Capital One",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2039534",
+      "entity": "Capital One Prime Auto Receivables Trust 2024-1",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Capital One",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2089663",
+      "entity": "Capital One Prime Auto Receivables Trust 2025-1",
+      "filings": 9,
+      "first": "2025-10-22",
+      "last": "2026-05-15",
+      "sponsor": "Capital One",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1867436",
+      "entity": "CarMax Auto Owner Trust 2021-3",
+      "filings": 3,
+      "first": "2025-07-15",
+      "last": "2025-09-15",
+      "sponsor": "CarMax",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1879747",
+      "entity": "CarMax Auto Owner Trust 2021-4",
+      "filings": 5,
+      "first": "2025-07-15",
+      "last": "2025-11-17",
+      "sponsor": "CarMax",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1899236",
+      "entity": "CarMax Auto Owner Trust 2022-1",
+      "filings": 9,
+      "first": "2025-07-15",
+      "last": "2026-03-16",
+      "sponsor": "CarMax",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1921745",
+      "entity": "CarMax Auto Owner Trust 2022-2",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "CarMax",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1934479",
+      "entity": "CarMax Auto Owner Trust 2022-3",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "CarMax",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1946521",
+      "entity": "CarMax Auto Owner Trust 2022-4",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "CarMax",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1959426",
+      "entity": "CarMax Auto Owner Trust 2023-1",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "CarMax",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1969339",
+      "entity": "CarMax Auto Owner Trust 2023-2",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "CarMax",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1980857",
+      "entity": "CarMax Auto Owner Trust 2023-3",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "CarMax",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1995430",
+      "entity": "CarMax Auto Owner Trust 2023-4",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "CarMax",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2003263",
+      "entity": "CarMax Auto Owner Trust 2024-1",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "CarMax",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2016948",
+      "entity": "CarMax Auto Owner Trust 2024-2",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "CarMax",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2029255",
+      "entity": "CarMax Auto Owner Trust 2024-3",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "CarMax",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2037519",
+      "entity": "CarMax Auto Owner Trust 2024-4",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "CarMax",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2049715",
+      "entity": "CarMax Auto Owner Trust 2025-1",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "CarMax",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2063979",
+      "entity": "CarMax Auto Owner Trust 2025-2",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "CarMax",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2074530",
+      "entity": "CarMax Auto Owner Trust 2025-3",
+      "filings": 12,
+      "first": "2025-07-09",
+      "last": "2026-05-15",
+      "sponsor": "CarMax",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2089777",
+      "entity": "CarMax Auto Owner Trust 2025-4",
+      "filings": 9,
+      "first": "2025-10-08",
+      "last": "2026-05-15",
+      "sponsor": "CarMax",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2094950",
+      "entity": "CarMax Auto Owner Trust 2026-1",
+      "filings": 6,
+      "first": "2026-01-13",
+      "last": "2026-05-15",
+      "sponsor": "CarMax",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2117307",
+      "entity": "CarMax Auto Owner Trust 2026-2",
+      "filings": 3,
+      "first": "2026-04-14",
+      "last": "2026-05-15",
+      "sponsor": "CarMax",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2025329",
+      "entity": "CarMax Select Receivables Trust 2024-A",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "CarMax",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2057719",
+      "entity": "CarMax Select Receivables Trust 2025-A",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "CarMax",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2083722",
+      "entity": "CarMax Select Receivables Trust 2025-B",
+      "filings": 10,
+      "first": "2025-09-08",
+      "last": "2026-05-15",
+      "sponsor": "CarMax",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2104651",
+      "entity": "CarMax Select Receivables Trust 2026-A",
+      "filings": 4,
+      "first": "2026-02-10",
+      "last": "2026-05-15",
+      "sponsor": "CarMax",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1801738",
+      "entity": "Carvana Auto Receivables Trust 2020-P1",
+      "filings": 6,
+      "first": "2025-07-15",
+      "last": "2025-12-15",
+      "sponsor": "Carvana",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1842012",
+      "entity": "Carvana Auto Receivables Trust 2021-N1",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Carvana",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1843643",
+      "entity": "Carvana Auto Receivables Trust 2021-N2",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Carvana",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1843653",
+      "entity": "Carvana Auto Receivables Trust 2021-N3",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Carvana",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1845211",
+      "entity": "Carvana Auto Receivables Trust 2021-N4",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Carvana",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1841341",
+      "entity": "Carvana Auto Receivables Trust 2021-P1",
+      "filings": 9,
+      "first": "2025-07-15",
+      "last": "2026-03-13",
+      "sponsor": "Carvana",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1843657",
+      "entity": "Carvana Auto Receivables Trust 2021-P2",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Carvana",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1843627",
+      "entity": "Carvana Auto Receivables Trust 2021-P3",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Carvana",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1845213",
+      "entity": "Carvana Auto Receivables Trust 2021-P4",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Carvana",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1903763",
+      "entity": "Carvana Auto Receivables Trust 2022-P1",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Carvana",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1903753",
+      "entity": "Carvana Auto Receivables Trust 2022-P2",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Carvana",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1903756",
+      "entity": "Carvana Auto Receivables Trust 2022-P3",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Carvana",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1999671",
+      "entity": "Carvana Auto Receivables Trust 2024-P2",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Carvana",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1999856",
+      "entity": "Carvana Auto Receivables Trust 2024-P3",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Carvana",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1999854",
+      "entity": "Carvana Auto Receivables Trust 2024-P4",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Carvana",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2037956",
+      "entity": "Carvana Auto Receivables Trust 2025-P1",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Carvana",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2037955",
+      "entity": "Carvana Auto Receivables Trust 2025-P2",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Carvana",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2037953",
+      "entity": "Carvana Auto Receivables Trust 2025-P3",
+      "filings": 9,
+      "first": "2025-09-10",
+      "last": "2026-05-15",
+      "sponsor": "Carvana",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2037952",
+      "entity": "Carvana Auto Receivables Trust 2025-P4",
+      "filings": 7,
+      "first": "2025-11-12",
+      "last": "2026-05-15",
+      "sponsor": "Carvana",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1976111",
+      "entity": "Carvana Auto Receivables Trust 2026-P1",
+      "filings": 4,
+      "first": "2026-03-04",
+      "last": "2026-05-15",
+      "sponsor": "Carvana",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1999855",
+      "entity": "Carvana Auto Receivables Trust 2026-P2",
+      "filings": 1,
+      "first": "2026-05-13",
+      "last": "2026-05-13",
+      "sponsor": "Carvana",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1993328",
+      "entity": "Bridgecrest Lending Auto Securitization Trust 2023-1",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "DriveTime / Bridgecrest",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2006743",
+      "entity": "Bridgecrest Lending Auto Securitization Trust 2024-1",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "DriveTime / Bridgecrest",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2018148",
+      "entity": "Bridgecrest Lending Auto Securitization Trust 2024-2",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "DriveTime / Bridgecrest",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2029465",
+      "entity": "Bridgecrest Lending Auto Securitization Trust 2024-3",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "DriveTime / Bridgecrest",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2036955",
+      "entity": "Bridgecrest Lending Auto Securitization Trust 2024-4",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "DriveTime / Bridgecrest",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2050168",
+      "entity": "Bridgecrest Lending Auto Securitization Trust 2025-1",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "DriveTime / Bridgecrest",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2059166",
+      "entity": "Bridgecrest Lending Auto Securitization Trust 2025-2",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "DriveTime / Bridgecrest",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2075766",
+      "entity": "Bridgecrest Lending Auto Securitization Trust 2025-3",
+      "filings": 11,
+      "first": "2025-07-16",
+      "last": "2026-05-15",
+      "sponsor": "DriveTime / Bridgecrest",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2086742",
+      "entity": "Bridgecrest Lending Auto Securitization Trust 2025-4",
+      "filings": 9,
+      "first": "2025-10-08",
+      "last": "2026-05-15",
+      "sponsor": "DriveTime / Bridgecrest",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2101434",
+      "entity": "Bridgecrest Lending Auto Securitization Trust 2026-1",
+      "filings": 6,
+      "first": "2026-01-14",
+      "last": "2026-05-15",
+      "sponsor": "DriveTime / Bridgecrest",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2121064",
+      "entity": "Bridgecrest Lending Auto Securitization Trust 2026-2",
+      "filings": 3,
+      "first": "2026-04-13",
+      "last": "2026-05-15",
+      "sponsor": "DriveTime / Bridgecrest",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1837985",
+      "entity": "Exeter Automobile Receivables Trust 2021-1",
+      "filings": 5,
+      "first": "2025-07-25",
+      "last": "2025-10-28",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1857355",
+      "entity": "Exeter Automobile Receivables Trust 2021-2",
+      "filings": 8,
+      "first": "2025-07-25",
+      "last": "2026-03-03",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1876620",
+      "entity": "Exeter Automobile Receivables Trust 2021-3",
+      "filings": 9,
+      "first": "2025-07-25",
+      "last": "2026-03-31",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1891012",
+      "entity": "Exeter Automobile Receivables Trust 2021-4",
+      "filings": 10,
+      "first": "2025-07-25",
+      "last": "2026-04-28",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1907570",
+      "entity": "Exeter Automobile Receivables Trust 2022-1",
+      "filings": 10,
+      "first": "2025-07-25",
+      "last": "2026-04-28",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1920761",
+      "entity": "Exeter Automobile Receivables Trust 2022-2",
+      "filings": 10,
+      "first": "2025-07-25",
+      "last": "2026-04-28",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1931330",
+      "entity": "Exeter Automobile Receivables Trust 2022-3",
+      "filings": 10,
+      "first": "2025-07-25",
+      "last": "2026-04-28",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1938750",
+      "entity": "Exeter Automobile Receivables Trust 2022-4",
+      "filings": 10,
+      "first": "2025-07-25",
+      "last": "2026-04-28",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1946318",
+      "entity": "Exeter Automobile Receivables Trust 2022-5",
+      "filings": 10,
+      "first": "2025-07-25",
+      "last": "2026-04-28",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1954436",
+      "entity": "Exeter Automobile Receivables Trust 2022-6",
+      "filings": 10,
+      "first": "2025-07-25",
+      "last": "2026-04-28",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1964225",
+      "entity": "Exeter Automobile Receivables Trust 2023-1",
+      "filings": 10,
+      "first": "2025-07-25",
+      "last": "2026-04-28",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1975195",
+      "entity": "Exeter Automobile Receivables Trust 2023-2",
+      "filings": 10,
+      "first": "2025-07-25",
+      "last": "2026-04-28",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1979451",
+      "entity": "Exeter Automobile Receivables Trust 2023-3",
+      "filings": 10,
+      "first": "2025-07-25",
+      "last": "2026-04-28",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1987418",
+      "entity": "Exeter Automobile Receivables Trust 2023-4",
+      "filings": 10,
+      "first": "2025-07-25",
+      "last": "2026-04-28",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1996670",
+      "entity": "Exeter Automobile Receivables Trust 2023-5",
+      "filings": 10,
+      "first": "2025-07-25",
+      "last": "2026-04-28",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2005087",
+      "entity": "Exeter Automobile Receivables Trust 2024-1",
+      "filings": 10,
+      "first": "2025-07-25",
+      "last": "2026-04-28",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2013062",
+      "entity": "Exeter Automobile Receivables Trust 2024-2",
+      "filings": 10,
+      "first": "2025-07-25",
+      "last": "2026-04-28",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2021010",
+      "entity": "Exeter Automobile Receivables Trust 2024-3",
+      "filings": 10,
+      "first": "2025-07-25",
+      "last": "2026-04-28",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2026417",
+      "entity": "Exeter Automobile Receivables Trust 2024-4",
+      "filings": 10,
+      "first": "2025-07-25",
+      "last": "2026-04-28",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2035303",
+      "entity": "Exeter Automobile Receivables Trust 2024-5",
+      "filings": 10,
+      "first": "2025-07-25",
+      "last": "2026-04-28",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2049379",
+      "entity": "Exeter Automobile Receivables Trust 2025-1",
+      "filings": 10,
+      "first": "2025-07-25",
+      "last": "2026-04-28",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2056803",
+      "entity": "Exeter Automobile Receivables Trust 2025-2",
+      "filings": 10,
+      "first": "2025-07-25",
+      "last": "2026-04-28",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2067124",
+      "entity": "Exeter Automobile Receivables Trust 2025-3",
+      "filings": 10,
+      "first": "2025-07-25",
+      "last": "2026-04-28",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2078220",
+      "entity": "Exeter Automobile Receivables Trust 2025-4",
+      "filings": 9,
+      "first": "2025-08-13",
+      "last": "2026-04-28",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2092528",
+      "entity": "Exeter Automobile Receivables Trust 2025-5",
+      "filings": 8,
+      "first": "2025-10-30",
+      "last": "2026-04-28",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2101848",
+      "entity": "Exeter Automobile Receivables Trust 2026-1",
+      "filings": 4,
+      "first": "2026-01-14",
+      "last": "2026-04-28",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2114382",
+      "entity": "Exeter Automobile Receivables Trust 2026-2",
+      "filings": 2,
+      "first": "2026-03-17",
+      "last": "2026-04-28",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2061324",
+      "entity": "Exeter Select Automobile Receivables Trust 2025-1",
+      "filings": 10,
+      "first": "2025-07-25",
+      "last": "2026-04-28",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2073963",
+      "entity": "Exeter Select Automobile Receivables Trust 2025-2",
+      "filings": 10,
+      "first": "2025-07-16",
+      "last": "2026-04-28",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2086449",
+      "entity": "Exeter Select Automobile Receivables Trust 2025-3",
+      "filings": 7,
+      "first": "2025-10-08",
+      "last": "2026-04-28",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2128772",
+      "entity": "Exeter Select Automobile Receivables Trust 2026-1",
+      "filings": 1,
+      "first": "2026-05-13",
+      "last": "2026-05-13",
+      "sponsor": "Exeter",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1986424",
+      "entity": "Fifth Third Auto Trust 2023-1",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "Fifth Third",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1959048",
+      "entity": "Ford Credit Auto Lease Trust 2023-A",
+      "filings": 3,
+      "first": "2025-07-17",
+      "last": "2025-09-17",
+      "sponsor": "Ford",
+      "product": "auto lease"
+    },
+    {
+      "cik": "1991085",
+      "entity": "Ford Credit Auto Lease Trust 2023-B",
+      "filings": 10,
+      "first": "2025-07-17",
+      "last": "2026-04-16",
+      "sponsor": "Ford",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2006933",
+      "entity": "Ford Credit Auto Lease Trust 2024-A",
+      "filings": 11,
+      "first": "2025-07-17",
+      "last": "2026-05-18",
+      "sponsor": "Ford",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2029654",
+      "entity": "Ford Credit Auto Lease Trust 2024-B",
+      "filings": 11,
+      "first": "2025-07-17",
+      "last": "2026-05-18",
+      "sponsor": "Ford",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2048913",
+      "entity": "Ford Credit Auto Lease Trust 2025-A",
+      "filings": 11,
+      "first": "2025-07-17",
+      "last": "2026-05-18",
+      "sponsor": "Ford",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2076811",
+      "entity": "Ford Credit Auto Lease Trust 2025-B",
+      "filings": 12,
+      "first": "2025-07-16",
+      "last": "2026-05-18",
+      "sponsor": "Ford",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2100629",
+      "entity": "Ford Credit Auto Lease Trust 2026-A",
+      "filings": 6,
+      "first": "2026-01-14",
+      "last": "2026-05-18",
+      "sponsor": "Ford",
+      "product": "auto lease"
+    },
+    {
+      "cik": "1519881",
+      "entity": "Ford Credit Auto Lease Two LLC",
+      "filings": 4,
+      "first": "2025-07-16",
+      "last": "2026-01-14",
+      "sponsor": "Ford",
+      "product": "auto lease"
+    },
+    {
+      "cik": "1900656",
+      "entity": "Ford Credit Auto Owner Trust 2022-A",
+      "filings": 6,
+      "first": "2025-07-17",
+      "last": "2025-12-16",
+      "sponsor": "Ford",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1931934",
+      "entity": "Ford Credit Auto Owner Trust 2022-B",
+      "filings": 9,
+      "first": "2025-07-17",
+      "last": "2026-03-17",
+      "sponsor": "Ford",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1944485",
+      "entity": "Ford Credit Auto Owner Trust 2022-C",
+      "filings": 11,
+      "first": "2025-07-17",
+      "last": "2026-05-18",
+      "sponsor": "Ford",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1951752",
+      "entity": "Ford Credit Auto Owner Trust 2022-D",
+      "filings": 11,
+      "first": "2025-07-17",
+      "last": "2026-05-18",
+      "sponsor": "Ford",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1967111",
+      "entity": "Ford Credit Auto Owner Trust 2023-A",
+      "filings": 11,
+      "first": "2025-07-17",
+      "last": "2026-05-18",
+      "sponsor": "Ford",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1977224",
+      "entity": "Ford Credit Auto Owner Trust 2023-B",
+      "filings": 11,
+      "first": "2025-07-17",
+      "last": "2026-05-18",
+      "sponsor": "Ford",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1998559",
+      "entity": "Ford Credit Auto Owner Trust 2023-C",
+      "filings": 11,
+      "first": "2025-07-17",
+      "last": "2026-05-18",
+      "sponsor": "Ford",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2014176",
+      "entity": "Ford Credit Auto Owner Trust 2024-A",
+      "filings": 11,
+      "first": "2025-07-17",
+      "last": "2026-05-18",
+      "sponsor": "Ford",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2023756",
+      "entity": "Ford Credit Auto Owner Trust 2024-B",
+      "filings": 11,
+      "first": "2025-07-17",
+      "last": "2026-05-18",
+      "sponsor": "Ford",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2033921",
+      "entity": "Ford Credit Auto Owner Trust 2024-C",
+      "filings": 11,
+      "first": "2025-07-17",
+      "last": "2026-05-18",
+      "sponsor": "Ford",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2042453",
+      "entity": "Ford Credit Auto Owner Trust 2024-D",
+      "filings": 11,
+      "first": "2025-07-17",
+      "last": "2026-05-18",
+      "sponsor": "Ford",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2057342",
+      "entity": "Ford Credit Auto Owner Trust 2025-A",
+      "filings": 11,
+      "first": "2025-07-17",
+      "last": "2026-05-18",
+      "sponsor": "Ford",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2082903",
+      "entity": "Ford Credit Auto Owner Trust 2025-B",
+      "filings": 10,
+      "first": "2025-09-17",
+      "last": "2026-05-18",
+      "sponsor": "Ford",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2092555",
+      "entity": "Ford Credit Auto Owner Trust 2025-C",
+      "filings": 7,
+      "first": "2025-11-12",
+      "last": "2026-05-18",
+      "sponsor": "Ford",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2113024",
+      "entity": "Ford Credit Auto Owner Trust 2026-A",
+      "filings": 4,
+      "first": "2026-03-11",
+      "last": "2026-05-18",
+      "sponsor": "Ford",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1957686",
+      "entity": "GM Financial Automobile Leasing Trust 2023-1",
+      "filings": 1,
+      "first": "2025-07-25",
+      "last": "2025-07-25",
+      "sponsor": "GM Financial",
+      "product": "auto lease"
+    },
+    {
+      "cik": "1971638",
+      "entity": "GM Financial Automobile Leasing Trust 2023-2",
+      "filings": 4,
+      "first": "2025-07-25",
+      "last": "2025-10-24",
+      "sponsor": "GM Financial",
+      "product": "auto lease"
+    },
+    {
+      "cik": "1984297",
+      "entity": "GM Financial Automobile Leasing Trust 2023-3",
+      "filings": 8,
+      "first": "2025-07-25",
+      "last": "2026-02-23",
+      "sponsor": "GM Financial",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2006652",
+      "entity": "GM Financial Automobile Leasing Trust 2024-1",
+      "filings": 11,
+      "first": "2025-07-25",
+      "last": "2026-05-22",
+      "sponsor": "GM Financial",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2016902",
+      "entity": "GM Financial Automobile Leasing Trust 2024-2",
+      "filings": 11,
+      "first": "2025-07-25",
+      "last": "2026-05-22",
+      "sponsor": "GM Financial",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2033569",
+      "entity": "GM Financial Automobile Leasing Trust 2024-3",
+      "filings": 11,
+      "first": "2025-07-25",
+      "last": "2026-05-22",
+      "sponsor": "GM Financial",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2049366",
+      "entity": "GM Financial Automobile Leasing Trust 2025-1",
+      "filings": 11,
+      "first": "2025-07-25",
+      "last": "2026-05-22",
+      "sponsor": "GM Financial",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2061777",
+      "entity": "GM Financial Automobile Leasing Trust 2025-2",
+      "filings": 11,
+      "first": "2025-07-25",
+      "last": "2026-05-22",
+      "sponsor": "GM Financial",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2074129",
+      "entity": "GM Financial Automobile Leasing Trust 2025-3",
+      "filings": 11,
+      "first": "2025-07-28",
+      "last": "2026-05-22",
+      "sponsor": "GM Financial",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2100562",
+      "entity": "GM Financial Automobile Leasing Trust 2026-1",
+      "filings": 5,
+      "first": "2026-01-26",
+      "last": "2026-05-22",
+      "sponsor": "GM Financial",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2120825",
+      "entity": "GM Financial Automobile Leasing Trust 2026-2",
+      "filings": 1,
+      "first": "2026-04-27",
+      "last": "2026-04-27",
+      "sponsor": "GM Financial",
+      "product": "auto lease"
+    },
+    {
+      "cik": "1867993",
+      "entity": "GM Financial Consumer Automobile Receivables Trust 2021-3",
+      "filings": 3,
+      "first": "2025-07-21",
+      "last": "2025-09-19",
+      "sponsor": "GM Financial",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1882961",
+      "entity": "GM Financial Consumer Automobile Receivables Trust 2021-4",
+      "filings": 6,
+      "first": "2025-07-21",
+      "last": "2025-12-18",
+      "sponsor": "GM Financial",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1896310",
+      "entity": "GM Financial Consumer Automobile Receivables Trust 2022-1",
+      "filings": 8,
+      "first": "2025-07-21",
+      "last": "2026-02-20",
+      "sponsor": "GM Financial",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1916232",
+      "entity": "GM Financial Consumer Automobile Receivables Trust 2022-2",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-21",
+      "sponsor": "GM Financial",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1932377",
+      "entity": "GM Financial Consumer Automobile Receivables Trust 2022-3",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-21",
+      "sponsor": "GM Financial",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1944019",
+      "entity": "GM Financial Consumer Automobile Receivables Trust 2022-4",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-21",
+      "sponsor": "GM Financial",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1957685",
+      "entity": "GM Financial Consumer Automobile Receivables Trust 2023-1",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-21",
+      "sponsor": "GM Financial",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1968204",
+      "entity": "GM Financial Consumer Automobile Receivables Trust 2023-2",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-21",
+      "sponsor": "GM Financial",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1979069",
+      "entity": "GM Financial Consumer Automobile Receivables Trust 2023-3",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-21",
+      "sponsor": "GM Financial",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1991088",
+      "entity": "GM Financial Consumer Automobile Receivables Trust 2023-4",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-21",
+      "sponsor": "GM Financial",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2003007",
+      "entity": "GM Financial Consumer Automobile Receivables Trust 2024-1",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-21",
+      "sponsor": "GM Financial",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2013919",
+      "entity": "GM Financial Consumer Automobile Receivables Trust 2024-2",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-21",
+      "sponsor": "GM Financial",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2026197",
+      "entity": "GM Financial Consumer Automobile Receivables Trust 2024-3",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-21",
+      "sponsor": "GM Financial",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2036780",
+      "entity": "GM Financial Consumer Automobile Receivables Trust 2024-4",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-21",
+      "sponsor": "GM Financial",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2047316",
+      "entity": "GM Financial Consumer Automobile Receivables Trust 2025-1",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-21",
+      "sponsor": "GM Financial",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2060535",
+      "entity": "GM Financial Consumer Automobile Receivables Trust 2025-2",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-21",
+      "sponsor": "GM Financial",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2071240",
+      "entity": "GM Financial Consumer Automobile Receivables Trust 2025-3",
+      "filings": 13,
+      "first": "2025-07-02",
+      "last": "2026-05-21",
+      "sponsor": "GM Financial",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2084404",
+      "entity": "GM Financial Consumer Automobile Receivables Trust 2025-4",
+      "filings": 9,
+      "first": "2025-09-29",
+      "last": "2026-05-21",
+      "sponsor": "GM Financial",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2099048",
+      "entity": "GM Financial Consumer Automobile Receivables Trust 2026-1",
+      "filings": 7,
+      "first": "2026-01-02",
+      "last": "2026-05-21",
+      "sponsor": "GM Financial",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2116462",
+      "entity": "GM Financial Consumer Automobile Receivables Trust 2026-2",
+      "filings": 3,
+      "first": "2026-04-02",
+      "last": "2026-05-21",
+      "sponsor": "GM Financial",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1861570",
+      "entity": "AmeriCredit Automobile Receivables Trust 2021-2",
+      "filings": 7,
+      "first": "2025-07-23",
+      "last": "2026-01-23",
+      "sponsor": "GM Financial (AmeriCredit)",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1888143",
+      "entity": "AmeriCredit Automobile Receivables Trust 2021-3",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-22",
+      "sponsor": "GM Financial (AmeriCredit)",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1910595",
+      "entity": "AmeriCredit Automobile Receivables Trust 2022-1",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-22",
+      "sponsor": "GM Financial (AmeriCredit)",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1929381",
+      "entity": "AmeriCredit Automobile Receivables Trust 2022-2",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-22",
+      "sponsor": "GM Financial (AmeriCredit)",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1963240",
+      "entity": "AmeriCredit Automobile Receivables Trust 2023-1",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-22",
+      "sponsor": "GM Financial (AmeriCredit)",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1987878",
+      "entity": "AmeriCredit Automobile Receivables Trust 2023-2",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-22",
+      "sponsor": "GM Financial (AmeriCredit)",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2020251",
+      "entity": "AmeriCredit Automobile Receivables Trust 2024-1",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-22",
+      "sponsor": "GM Financial (AmeriCredit)",
+      "product": "auto loan"
+    },
+    {
+      "cik": "890975",
+      "entity": "AMERICAN HONDA RECEIVABLES LLC",
+      "filings": 151,
+      "first": "2025-07-24",
+      "last": "2026-05-22",
+      "sponsor": "Honda",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1902266",
+      "entity": "Honda Auto Receivables 2022-1 Owner Trust",
+      "filings": 3,
+      "first": "2025-07-24",
+      "last": "2025-09-23",
+      "sponsor": "Honda",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1937619",
+      "entity": "Honda Auto Receivables 2022-2 Owner Trust",
+      "filings": 8,
+      "first": "2025-07-24",
+      "last": "2026-02-20",
+      "sponsor": "Honda",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1962487",
+      "entity": "Honda Auto Receivables 2023-1 Owner Trust",
+      "filings": 11,
+      "first": "2025-07-24",
+      "last": "2026-05-22",
+      "sponsor": "Honda",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1976562",
+      "entity": "Honda Auto Receivables 2023-2 Owner Trust",
+      "filings": 11,
+      "first": "2025-07-24",
+      "last": "2026-05-22",
+      "sponsor": "Honda",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1985449",
+      "entity": "Honda Auto Receivables 2023-3 Owner Trust",
+      "filings": 11,
+      "first": "2025-07-24",
+      "last": "2026-05-22",
+      "sponsor": "Honda",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1996308",
+      "entity": "Honda Auto Receivables 2023-4 Owner Trust",
+      "filings": 11,
+      "first": "2025-07-24",
+      "last": "2026-05-22",
+      "sponsor": "Honda",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2008953",
+      "entity": "Honda Auto Receivables 2024-1 Owner Trust",
+      "filings": 11,
+      "first": "2025-07-24",
+      "last": "2026-05-22",
+      "sponsor": "Honda",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2019551",
+      "entity": "Honda Auto Receivables 2024-2 Owner Trust",
+      "filings": 11,
+      "first": "2025-07-24",
+      "last": "2026-05-22",
+      "sponsor": "Honda",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2029555",
+      "entity": "Honda Auto Receivables 2024-3 Owner Trust",
+      "filings": 11,
+      "first": "2025-07-24",
+      "last": "2026-05-22",
+      "sponsor": "Honda",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2037549",
+      "entity": "Honda Auto Receivables 2024-4 Owner Trust",
+      "filings": 11,
+      "first": "2025-07-24",
+      "last": "2026-05-22",
+      "sponsor": "Honda",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2052479",
+      "entity": "Honda Auto Receivables 2025-1 Owner Trust",
+      "filings": 11,
+      "first": "2025-07-24",
+      "last": "2026-05-22",
+      "sponsor": "Honda",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2062789",
+      "entity": "Honda Auto Receivables 2025-2 Owner Trust",
+      "filings": 11,
+      "first": "2025-07-24",
+      "last": "2026-05-22",
+      "sponsor": "Honda",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2077602",
+      "entity": "Honda Auto Receivables 2025-3 Owner Trust",
+      "filings": 12,
+      "first": "2025-07-30",
+      "last": "2026-05-22",
+      "sponsor": "Honda",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2089171",
+      "entity": "Honda Auto Receivables 2025-4 Owner Trust",
+      "filings": 9,
+      "first": "2025-10-29",
+      "last": "2026-05-22",
+      "sponsor": "Honda",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2100818",
+      "entity": "Honda Auto Receivables 2026-1 Owner Trust",
+      "filings": 6,
+      "first": "2026-02-03",
+      "last": "2026-05-22",
+      "sponsor": "Honda",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2123682",
+      "entity": "Honda Auto Receivables 2026-2 Owner Trust",
+      "filings": 3,
+      "first": "2026-04-29",
+      "last": "2026-04-29",
+      "sponsor": "Honda",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1853902",
+      "entity": "Hyundai Auto Receivables Trust 2021-A",
+      "filings": 2,
+      "first": "2025-07-23",
+      "last": "2025-08-21",
+      "sponsor": "Hyundai",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1869889",
+      "entity": "Hyundai Auto Receivables Trust 2021-B",
+      "filings": 6,
+      "first": "2025-07-23",
+      "last": "2025-12-18",
+      "sponsor": "Hyundai",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1888347",
+      "entity": "Hyundai Auto Receivables Trust 2021-C",
+      "filings": 9,
+      "first": "2025-07-23",
+      "last": "2026-03-19",
+      "sponsor": "Hyundai",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1913196",
+      "entity": "Hyundai Auto Receivables Trust 2022-A",
+      "filings": 10,
+      "first": "2025-07-23",
+      "last": "2026-04-23",
+      "sponsor": "Hyundai",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1932485",
+      "entity": "Hyundai Auto Receivables Trust 2022-B",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-21",
+      "sponsor": "Hyundai",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1949662",
+      "entity": "Hyundai Auto Receivables Trust 2022-C",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-21",
+      "sponsor": "Hyundai",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1968583",
+      "entity": "Hyundai Auto Receivables Trust 2023-A",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-21",
+      "sponsor": "Hyundai",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1980330",
+      "entity": "Hyundai Auto Receivables Trust 2023-B",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-21",
+      "sponsor": "Hyundai",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1996910",
+      "entity": "Hyundai Auto Receivables Trust 2023-C",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-21",
+      "sponsor": "Hyundai",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2010834",
+      "entity": "Hyundai Auto Receivables Trust 2024-A",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-21",
+      "sponsor": "Hyundai",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2027363",
+      "entity": "Hyundai Auto Receivables Trust 2024-B",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-21",
+      "sponsor": "Hyundai",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2037227",
+      "entity": "Hyundai Auto Receivables Trust 2024-C",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-21",
+      "sponsor": "Hyundai",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2056104",
+      "entity": "Hyundai Auto Receivables Trust 2025-A",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-21",
+      "sponsor": "Hyundai",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2069716",
+      "entity": "Hyundai Auto Receivables Trust 2025-B",
+      "filings": 12,
+      "first": "2025-07-23",
+      "last": "2026-05-21",
+      "sponsor": "Hyundai",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2082419",
+      "entity": "Hyundai Auto Receivables Trust 2025-C",
+      "filings": 12,
+      "first": "2025-09-02",
+      "last": "2026-05-21",
+      "sponsor": "Hyundai",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2091679",
+      "entity": "Hyundai Auto Receivables Trust 2025-D",
+      "filings": 10,
+      "first": "2025-10-28",
+      "last": "2026-05-21",
+      "sponsor": "Hyundai",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2104134",
+      "entity": "Hyundai Auto Receivables Trust 2026-A",
+      "filings": 7,
+      "first": "2026-02-02",
+      "last": "2026-05-21",
+      "sponsor": "Hyundai",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1974300",
+      "entity": "Mercedes-Benz Auto Lease Trust 2023-A",
+      "filings": 6,
+      "first": "2025-07-21",
+      "last": "2025-12-19",
+      "sponsor": "Mercedes-Benz",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2016973",
+      "entity": "Mercedes-Benz Auto Lease Trust 2024-A",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-21",
+      "sponsor": "Mercedes-Benz",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2033250",
+      "entity": "Mercedes-Benz Auto Lease Trust 2024-B",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-21",
+      "sponsor": "Mercedes-Benz",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2064615",
+      "entity": "Mercedes-Benz Auto Lease Trust 2025-A",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-21",
+      "sponsor": "Mercedes-Benz",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2079358",
+      "entity": "Mercedes-Benz Auto Lease Trust 2025-B",
+      "filings": 9,
+      "first": "2025-10-07",
+      "last": "2026-05-21",
+      "sponsor": "Mercedes-Benz",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2096965",
+      "entity": "Mercedes-Benz Auto Lease Trust 2026-A",
+      "filings": 6,
+      "first": "2026-01-06",
+      "last": "2026-05-21",
+      "sponsor": "Mercedes-Benz",
+      "product": "auto lease"
+    },
+    {
+      "cik": "1878122",
+      "entity": "Mercedes-Benz Auto Receivables Trust 2021-1",
+      "filings": 6,
+      "first": "2025-07-21",
+      "last": "2025-12-19",
+      "sponsor": "Mercedes-Benz",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1951118",
+      "entity": "Mercedes-Benz Auto Receivables Trust 2022-1",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-21",
+      "sponsor": "Mercedes-Benz",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1957424",
+      "entity": "Mercedes-Benz Auto Receivables Trust 2023-1",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-21",
+      "sponsor": "Mercedes-Benz",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1993977",
+      "entity": "Mercedes-Benz Auto Receivables Trust 2023-2",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-21",
+      "sponsor": "Mercedes-Benz",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1998822",
+      "entity": "Mercedes-Benz Auto Receivables Trust 2024-1",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-21",
+      "sponsor": "Mercedes-Benz",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2044492",
+      "entity": "Mercedes-Benz Auto Receivables Trust 2025-1",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-21",
+      "sponsor": "Mercedes-Benz",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2115657",
+      "entity": "Mercedes-Benz Auto Receivables Trust 2026-1",
+      "filings": 2,
+      "first": "2026-05-05",
+      "last": "2026-05-05",
+      "sponsor": "Mercedes-Benz",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1244832",
+      "entity": "NISSAN AUTO LEASING LLC II",
+      "filings": 55,
+      "first": "2025-07-14",
+      "last": "2026-05-20",
+      "sponsor": "Nissan",
+      "product": "auto lease"
+    },
+    {
+      "cik": "1129068",
+      "entity": "NISSAN AUTO RECEIVABLES Co II LLC",
+      "filings": 92,
+      "first": "2025-07-23",
+      "last": "2026-05-20",
+      "sponsor": "Nissan",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1978414",
+      "entity": "Nissan Auto Lease Trust 2023-B",
+      "filings": 5,
+      "first": "2025-07-23",
+      "last": "2025-11-19",
+      "sponsor": "Nissan",
+      "product": "auto lease"
+    },
+    {
+      "cik": "1999583",
+      "entity": "Nissan Auto Lease Trust 2024-A",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-20",
+      "sponsor": "Nissan",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2029406",
+      "entity": "Nissan Auto Lease Trust 2024-B",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-20",
+      "sponsor": "Nissan",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2050756",
+      "entity": "Nissan Auto Lease Trust 2025-A",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-20",
+      "sponsor": "Nissan",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2071585",
+      "entity": "Nissan Auto Lease Trust 2025-B",
+      "filings": 12,
+      "first": "2025-07-14",
+      "last": "2026-05-20",
+      "sponsor": "Nissan",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2105816",
+      "entity": "Nissan Auto Lease Trust 2026-A",
+      "filings": 5,
+      "first": "2026-02-09",
+      "last": "2026-05-20",
+      "sponsor": "Nissan",
+      "product": "auto lease"
+    },
+    {
+      "cik": "1864913",
+      "entity": "Nissan Auto Receivables 2021-A Owner Trust",
+      "filings": 4,
+      "first": "2025-07-23",
+      "last": "2025-10-22",
+      "sponsor": "Nissan",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1905655",
+      "entity": "Nissan Auto Receivables 2022-A Owner Trust",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-20",
+      "sponsor": "Nissan",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1941405",
+      "entity": "Nissan Auto Receivables 2022-B Owner Trust",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-20",
+      "sponsor": "Nissan",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1971902",
+      "entity": "Nissan Auto Receivables 2023-A Owner Trust",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-20",
+      "sponsor": "Nissan",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1995403",
+      "entity": "Nissan Auto Receivables 2023-B Owner Trust",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-20",
+      "sponsor": "Nissan",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2017943",
+      "entity": "Nissan Auto Receivables 2024-A Owner Trust",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-20",
+      "sponsor": "Nissan",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2035264",
+      "entity": "Nissan Auto Receivables 2024-B Owner Trust",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-20",
+      "sponsor": "Nissan",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2063629",
+      "entity": "Nissan Auto Receivables 2025-A Owner Trust",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-20",
+      "sponsor": "Nissan",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2091790",
+      "entity": "Nissan Auto Receivables 2025-B Owner Trust",
+      "filings": 9,
+      "first": "2025-11-07",
+      "last": "2026-05-20",
+      "sponsor": "Nissan",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2130293",
+      "entity": "Nissan Auto Receivables 2026-A Owner Trust",
+      "filings": 2,
+      "first": "2026-05-11",
+      "last": "2026-05-11",
+      "sponsor": "Nissan",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2067387",
+      "entity": "DRIVE AUTO RECEIVABLES TRUST 2025-1",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2082136",
+      "entity": "DRIVE AUTO RECEIVABLES TRUST 2025-2",
+      "filings": 10,
+      "first": "2025-09-10",
+      "last": "2026-05-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1875229",
+      "entity": "Drive Auto Receivables Trust 2021-2",
+      "filings": 4,
+      "first": "2025-07-15",
+      "last": "2025-10-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1890433",
+      "entity": "Drive Auto Receivables Trust 2021-3",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2009921",
+      "entity": "Drive Auto Receivables Trust 2024-1",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2036081",
+      "entity": "Drive Auto Receivables Trust 2024-2",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1383094",
+      "entity": "SANTANDER DRIVE AUTO RECEIVABLES LLC",
+      "filings": 317,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1830976",
+      "entity": "Santander Drive Auto Receivables Trust 2020-4",
+      "filings": 5,
+      "first": "2025-07-15",
+      "last": "2025-11-17",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1839893",
+      "entity": "Santander Drive Auto Receivables Trust 2021-1",
+      "filings": 6,
+      "first": "2025-07-15",
+      "last": "2025-12-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1859055",
+      "entity": "Santander Drive Auto Receivables Trust 2021-2",
+      "filings": 1,
+      "first": "2025-07-15",
+      "last": "2025-07-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1868834",
+      "entity": "Santander Drive Auto Receivables Trust 2021-3",
+      "filings": 3,
+      "first": "2025-07-15",
+      "last": "2025-09-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1883955",
+      "entity": "Santander Drive Auto Receivables Trust 2021-4",
+      "filings": 7,
+      "first": "2025-07-15",
+      "last": "2026-01-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1905242",
+      "entity": "Santander Drive Auto Receivables Trust 2022-1",
+      "filings": 4,
+      "first": "2025-07-15",
+      "last": "2025-10-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1913963",
+      "entity": "Santander Drive Auto Receivables Trust 2022-2",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1924957",
+      "entity": "Santander Drive Auto Receivables Trust 2022-3",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1934902",
+      "entity": "Santander Drive Auto Receivables Trust 2022-4",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1941255",
+      "entity": "Santander Drive Auto Receivables Trust 2022-5",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1943670",
+      "entity": "Santander Drive Auto Receivables Trust 2022-6",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1947426",
+      "entity": "Santander Drive Auto Receivables Trust 2022-7",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1959826",
+      "entity": "Santander Drive Auto Receivables Trust 2023-1",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1964220",
+      "entity": "Santander Drive Auto Receivables Trust 2023-2",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1982819",
+      "entity": "Santander Drive Auto Receivables Trust 2023-3",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1987641",
+      "entity": "Santander Drive Auto Receivables Trust 2023-4",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1993879",
+      "entity": "Santander Drive Auto Receivables Trust 2023-5",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1999133",
+      "entity": "Santander Drive Auto Receivables Trust 2023-6",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2004812",
+      "entity": "Santander Drive Auto Receivables Trust 2024-1",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2018245",
+      "entity": "Santander Drive Auto Receivables Trust 2024-2",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2024522",
+      "entity": "Santander Drive Auto Receivables Trust 2024-3",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2031161",
+      "entity": "Santander Drive Auto Receivables Trust 2024-4",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2039227",
+      "entity": "Santander Drive Auto Receivables Trust 2024-5",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2049903",
+      "entity": "Santander Drive Auto Receivables Trust 2025-1",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2055936",
+      "entity": "Santander Drive Auto Receivables Trust 2025-2",
+      "filings": 11,
+      "first": "2025-07-15",
+      "last": "2026-05-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2075635",
+      "entity": "Santander Drive Auto Receivables Trust 2025-3",
+      "filings": 12,
+      "first": "2025-07-17",
+      "last": "2026-05-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2094373",
+      "entity": "Santander Drive Auto Receivables Trust 2025-4",
+      "filings": 7,
+      "first": "2025-11-06",
+      "last": "2026-05-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2105961",
+      "entity": "Santander Drive Auto Receivables Trust 2026-1",
+      "filings": 5,
+      "first": "2026-02-11",
+      "last": "2026-05-15",
+      "sponsor": "Santander Consumer",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1131131",
+      "entity": "TOYOTA AUTO FINANCE RECEIVABLES LLC",
+      "filings": 13,
+      "first": "2025-07-15",
+      "last": "2026-04-07",
+      "sponsor": "Toyota",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1859855",
+      "entity": "Toyota Auto Receivables 2021-B Owner Trust",
+      "filings": 1,
+      "first": "2025-07-29",
+      "last": "2025-07-29",
+      "sponsor": "Toyota",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1878610",
+      "entity": "Toyota Auto Receivables 2021-C Owner Trust",
+      "filings": 5,
+      "first": "2025-07-29",
+      "last": "2025-11-25",
+      "sponsor": "Toyota",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1886967",
+      "entity": "Toyota Auto Receivables 2021-D Owner Trust",
+      "filings": 7,
+      "first": "2025-07-29",
+      "last": "2026-01-28",
+      "sponsor": "Toyota",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1897392",
+      "entity": "Toyota Auto Receivables 2022-A Owner Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "Toyota",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1914281",
+      "entity": "Toyota Auto Receivables 2022-B Owner Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "Toyota",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1933877",
+      "entity": "Toyota Auto Receivables 2022-C Owner Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "Toyota",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1946790",
+      "entity": "Toyota Auto Receivables 2022-D Owner Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "Toyota",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1955778",
+      "entity": "Toyota Auto Receivables 2023-A Owner Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "Toyota",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1973043",
+      "entity": "Toyota Auto Receivables 2023-B Owner Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "Toyota",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1984199",
+      "entity": "Toyota Auto Receivables 2023-C Owner Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "Toyota",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1994222",
+      "entity": "Toyota Auto Receivables 2023-D Owner Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "Toyota",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2002262",
+      "entity": "Toyota Auto Receivables 2024-A Owner Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "Toyota",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2012786",
+      "entity": "Toyota Auto Receivables 2024-B Owner Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "Toyota",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2026605",
+      "entity": "Toyota Auto Receivables 2024-C Owner Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "Toyota",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2036936",
+      "entity": "Toyota Auto Receivables 2024-D Owner Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "Toyota",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2047571",
+      "entity": "Toyota Auto Receivables 2025-A Owner Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "Toyota",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2058316",
+      "entity": "Toyota Auto Receivables 2025-B Owner Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "Toyota",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2063142",
+      "entity": "Toyota Auto Receivables 2025-C Owner Trust",
+      "filings": 12,
+      "first": "2025-07-15",
+      "last": "2026-04-28",
+      "sponsor": "Toyota",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2063141",
+      "entity": "Toyota Auto Receivables 2025-D Owner Trust",
+      "filings": 9,
+      "first": "2025-10-07",
+      "last": "2026-04-28",
+      "sponsor": "Toyota",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2099539",
+      "entity": "Toyota Auto Receivables 2026-A Owner Trust",
+      "filings": 6,
+      "first": "2026-01-06",
+      "last": "2026-04-28",
+      "sponsor": "Toyota",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2099540",
+      "entity": "Toyota Auto Receivables 2026-B Owner Trust",
+      "filings": 3,
+      "first": "2026-04-07",
+      "last": "2026-04-07",
+      "sponsor": "Toyota",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1182534",
+      "entity": "VOLKSWAGEN AUTO LEASE/LOAN UNDERWRITTEN FUNDING, LLC",
+      "filings": 96,
+      "first": "2025-07-21",
+      "last": "2026-05-20",
+      "sponsor": "Volkswagen",
+      "product": "auto lease"
+    },
+    {
+      "cik": "1990353",
+      "entity": "Volkswagen Auto Lease Trust 2023-A",
+      "filings": 7,
+      "first": "2025-07-21",
+      "last": "2026-01-20",
+      "sponsor": "Volkswagen",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2010414",
+      "entity": "Volkswagen Auto Lease Trust 2024-A",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-20",
+      "sponsor": "Volkswagen",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2070161",
+      "entity": "Volkswagen Auto Lease Trust 2025-A",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-20",
+      "sponsor": "Volkswagen",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2082991",
+      "entity": "Volkswagen Auto Lease Trust 2025-B",
+      "filings": 10,
+      "first": "2025-09-02",
+      "last": "2026-05-20",
+      "sponsor": "Volkswagen",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2115349",
+      "entity": "Volkswagen Auto Lease Trust 2026-A",
+      "filings": 4,
+      "first": "2026-03-10",
+      "last": "2026-05-20",
+      "sponsor": "Volkswagen",
+      "product": "auto lease"
+    },
+    {
+      "cik": "1878944",
+      "entity": "Volkswagen Auto Loan Enhanced Trust 2021-1",
+      "filings": 1,
+      "first": "2025-07-21",
+      "last": "2025-07-21",
+      "sponsor": "Volkswagen",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1976946",
+      "entity": "Volkswagen Auto Loan Enhanced Trust 2023-1",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-20",
+      "sponsor": "Volkswagen",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1998124",
+      "entity": "Volkswagen Auto Loan Enhanced Trust 2023-2",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-20",
+      "sponsor": "Volkswagen",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2043149",
+      "entity": "Volkswagen Auto Loan Enhanced Trust 2024-1",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-20",
+      "sponsor": "Volkswagen",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2054483",
+      "entity": "Volkswagen Auto Loan Enhanced Trust 2025-1",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-20",
+      "sponsor": "Volkswagen",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2095374",
+      "entity": "Volkswagen Auto Loan Enhanced Trust 2025-2",
+      "filings": 8,
+      "first": "2025-11-12",
+      "last": "2026-05-20",
+      "sponsor": "Volkswagen",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1083199",
+      "entity": "WORLD OMNI AUTO RECEIVABLES LLC",
+      "filings": 195,
+      "first": "2025-07-28",
+      "last": "2026-04-29",
+      "sponsor": "World Omni",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1872327",
+      "entity": "World Omni Auto Receivables Trust 2021-C",
+      "filings": 3,
+      "first": "2025-07-29",
+      "last": "2025-09-29",
+      "sponsor": "World Omni",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1885500",
+      "entity": "World Omni Auto Receivables Trust 2021-D",
+      "filings": 5,
+      "first": "2025-07-29",
+      "last": "2025-11-28",
+      "sponsor": "World Omni",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1905216",
+      "entity": "World Omni Auto Receivables Trust 2022-A",
+      "filings": 9,
+      "first": "2025-07-29",
+      "last": "2026-03-27",
+      "sponsor": "World Omni",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1926999",
+      "entity": "World Omni Auto Receivables Trust 2022-B",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "World Omni",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1935951",
+      "entity": "World Omni Auto Receivables Trust 2022-C",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "World Omni",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1950786",
+      "entity": "World Omni Auto Receivables Trust 2022-D",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "World Omni",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1959508",
+      "entity": "World Omni Auto Receivables Trust 2023-A",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "World Omni",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1969590",
+      "entity": "World Omni Auto Receivables Trust 2023-B",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "World Omni",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1986299",
+      "entity": "World Omni Auto Receivables Trust 2023-C",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "World Omni",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1994845",
+      "entity": "World Omni Auto Receivables Trust 2023-D",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "World Omni",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2007987",
+      "entity": "World Omni Auto Receivables Trust 2024-A",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "World Omni",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2021535",
+      "entity": "World Omni Auto Receivables Trust 2024-B",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "World Omni",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2029490",
+      "entity": "World Omni Auto Receivables Trust 2024-C",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "World Omni",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2046523",
+      "entity": "World Omni Auto Receivables Trust 2025-A",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "World Omni",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2065415",
+      "entity": "World Omni Auto Receivables Trust 2025-B",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "World Omni",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2074794",
+      "entity": "World Omni Auto Receivables Trust 2025-C",
+      "filings": 11,
+      "first": "2025-07-28",
+      "last": "2026-04-29",
+      "sponsor": "World Omni",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2087069",
+      "entity": "World Omni Auto Receivables Trust 2025-D",
+      "filings": 8,
+      "first": "2025-10-01",
+      "last": "2026-04-29",
+      "sponsor": "World Omni",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2104367",
+      "entity": "World Omni Auto Receivables Trust 2026-A",
+      "filings": 5,
+      "first": "2026-02-02",
+      "last": "2026-04-29",
+      "sponsor": "World Omni",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2128465",
+      "entity": "World Omni Auto Receivables Trust 2026-B",
+      "filings": 2,
+      "first": "2026-04-29",
+      "last": "2026-04-29",
+      "sponsor": "World Omni",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1974913",
+      "entity": "World Omni Automobile Lease Securitization Trust 2023-A",
+      "filings": 6,
+      "first": "2025-07-29",
+      "last": "2025-12-29",
+      "sponsor": "World Omni",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2015719",
+      "entity": "World Omni Automobile Lease Securitization Trust 2024-A",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "World Omni",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2056235",
+      "entity": "World Omni Automobile Lease Securitization Trust 2025-A",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "World Omni",
+      "product": "auto lease"
+    },
+    {
+      "cik": "2111093",
+      "entity": "World Omni Automobile Lease Securitization Trust 2026-A",
+      "filings": 3,
+      "first": "2026-03-11",
+      "last": "2026-04-29",
+      "sponsor": "World Omni",
+      "product": "auto lease"
+    },
+    {
+      "cik": "1878872",
+      "entity": "World Omni Select Auto Trust 2021-A",
+      "filings": 4,
+      "first": "2025-07-29",
+      "last": "2025-10-29",
+      "sponsor": "World Omni",
+      "product": "auto loan"
+    },
+    {
+      "cik": "1966071",
+      "entity": "World Omni Select Auto Trust 2023-A",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "World Omni",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2026491",
+      "entity": "World Omni Select Auto Trust 2024-A",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "World Omni",
+      "product": "auto loan"
+    },
+    {
+      "cik": "2082708",
+      "entity": "World Omni Select Auto Trust 2025-A",
+      "filings": 8,
+      "first": "2025-09-10",
+      "last": "2026-04-29",
+      "sponsor": "World Omni",
+      "product": "auto loan"
+    }
+  ],
+  "non_auto_filers_top1000": [
+    {
+      "cik": "1260125",
+      "entity": "HYUNDAI ABS FUNDING LLC",
+      "filings": 167,
+      "first": "2025-07-23",
+      "last": "2026-05-21",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1477336",
+      "entity": "Ally Auto Assets LLC",
+      "filings": 76,
+      "first": "2025-07-17",
+      "last": "2026-05-20",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1114926",
+      "entity": "HARLEY-DAVIDSON CUSTOMER FUNDING CORP.",
+      "filings": 68,
+      "first": "2025-07-22",
+      "last": "2026-05-21",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1463814",
+      "entity": "Mercedes-Benz Retail Receivables LLC",
+      "filings": 63,
+      "first": "2025-07-21",
+      "last": "2026-05-21",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1537805",
+      "entity": "Mercedes-Benz Trust Leasing LLC",
+      "filings": 54,
+      "first": "2025-07-21",
+      "last": "2026-05-21",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1974820",
+      "entity": "Bridgecrest Auto Funding LLC",
+      "filings": 38,
+      "first": "2025-07-16",
+      "last": "2026-05-15",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1439697",
+      "entity": "World Omni Auto Leasing LLC",
+      "filings": 29,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1706303",
+      "entity": "BANK 2017-BNK5",
+      "filings": 11,
+      "first": "2025-07-02",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1718322",
+      "entity": "BANK 2017-BNK8",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1731627",
+      "entity": "BANK 2018-BNK11",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1749973",
+      "entity": "BANK 2018-BNK14",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1769961",
+      "entity": "BANK 2019-BNK17",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1784958",
+      "entity": "BANK 2019-BNK20",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1792414",
+      "entity": "BANK 2019-BNK23",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1803308",
+      "entity": "BANK 2020-BNK26",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1830315",
+      "entity": "BANK 2020-BNK29",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1848411",
+      "entity": "BANK 2021-BNK32",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1872347",
+      "entity": "BANK 2021-BNK35",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1895567",
+      "entity": "BANK 2021-BNK38",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1920442",
+      "entity": "BANK 2022-BNK41",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1950141",
+      "entity": "BANK 2022-BNK44",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2036193",
+      "entity": "BANK 2024-BNK48",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1979748",
+      "entity": "BANK5 2023-5YR2",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2041680",
+      "entity": "BANK5 2024-5YR11",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2006016",
+      "entity": "BANK5 2024-5YR5",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2022503",
+      "entity": "BANK5 2024-5YR7",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1734103",
+      "entity": "BENCHMARK 2018-B3 COMMERCIAL MORTGAGE TRUST",
+      "filings": 11,
+      "first": "2025-07-24",
+      "last": "2026-05-22",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1751874",
+      "entity": "BENCHMARK 2018-B6 MORTGAGE TRUST",
+      "filings": 11,
+      "first": "2025-07-24",
+      "last": "2026-05-22",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2057363",
+      "entity": "BMO 2025-5C10 Mortgage Trust",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-30",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1802215",
+      "entity": "Benchmark 2020-B17 Mortgage Trust",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2004982",
+      "entity": "Benchmark 2024-V5 Mortgage Trust",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-22",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2049534",
+      "entity": "Benchmark 2025-V13 Mortgage Trust",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-30",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1259380",
+      "entity": "CARMAX AUTO FUNDING LLC",
+      "filings": 11,
+      "first": "2025-07-09",
+      "last": "2026-04-14",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1693368",
+      "entity": "CD 2017-CD3 Mortgage Trust",
+      "filings": 11,
+      "first": "2025-07-24",
+      "last": "2026-05-22",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1702745",
+      "entity": "CD 2017-CD4 Mortgage Trust",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-22",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1690110",
+      "entity": "CFCRE 2016-C7 Mortgage Trust",
+      "filings": 11,
+      "first": "2025-07-18",
+      "last": "2026-05-22",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1690255",
+      "entity": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2016-P6",
+      "filings": 11,
+      "first": "2025-07-24",
+      "last": "2026-05-22",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1700668",
+      "entity": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-P7",
+      "filings": 11,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1731044",
+      "entity": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-B2",
+      "filings": 11,
+      "first": "2025-07-24",
+      "last": "2026-05-22",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1740450",
+      "entity": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-C5",
+      "filings": 11,
+      "first": "2025-07-24",
+      "last": "2026-05-22",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1757925",
+      "entity": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-C6",
+      "filings": 11,
+      "first": "2025-07-24",
+      "last": "2026-05-22",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1783287",
+      "entity": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC41",
+      "filings": 11,
+      "first": "2025-07-24",
+      "last": "2026-05-22",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1791183",
+      "entity": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC43",
+      "filings": 11,
+      "first": "2025-07-24",
+      "last": "2026-05-22",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1714154",
+      "entity": "COMM 2017-COR2 Mortgage Trust",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-22",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1735733",
+      "entity": "COMM 2018-COR3 Mortgage Trust",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-22",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1708131",
+      "entity": "CSAIL 2017-C8 Commercial Mortgage Trust",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1720474",
+      "entity": "CSAIL 2017-CX10 Commercial Mortgage Trust",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1716602",
+      "entity": "CSAIL 2017-CX9 Commercial Mortgage Trust",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1752594",
+      "entity": "CSAIL 2018-C14 Commercial Mortgage Trust",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1732963",
+      "entity": "CSAIL 2018-CX11 Commercial Mortgage Trust",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1745511",
+      "entity": "CSAIL 2018-CX12 Commercial Mortgage Trust",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1763502",
+      "entity": "CSAIL 2019-C15 Commercial Mortgage Trust",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1776086",
+      "entity": "CSAIL 2019-C16 Commercial Mortgage Trust",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1786008",
+      "entity": "CSAIL 2019-C17 Commercial Mortgage Trust",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1792905",
+      "entity": "CSAIL 2019-C18 Commercial Mortgage Trust",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1803702",
+      "entity": "CSAIL 2020-C19 Commercial Mortgage Trust",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1832873",
+      "entity": "CSAIL 2021-C20 Commercial Mortgage Trust",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1691198",
+      "entity": "CSMC 2016-NXSR Commercial Mortgage Trust",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1706403",
+      "entity": "DBJPM 2017-C6 Mortgage Trust",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-22",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1961629",
+      "entity": "FIVE 2023-V1 Mortgage Trust",
+      "filings": 11,
+      "first": "2025-07-21",
+      "last": "2026-05-22",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1693737",
+      "entity": "GS Mortgage Securities Trust 2017-GS5",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-21",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1704459",
+      "entity": "GS Mortgage Securities Trust 2017-GS6",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-21",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1710765",
+      "entity": "GS Mortgage Securities Trust 2017-GS7",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-21",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1718483",
+      "entity": "GS Mortgage Securities Trust 2017-GS8",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-21",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1742373",
+      "entity": "GS Mortgage Securities Trust 2018-GS10",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-21",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1731056",
+      "entity": "GS Mortgage Securities Trust 2018-GS9",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-21",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1763207",
+      "entity": "GS Mortgage Securities Trust 2019-GC38",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-21",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1771501",
+      "entity": "GS Mortgage Securities Trust 2019-GC39",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-21",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1778232",
+      "entity": "GS Mortgage Securities Trust 2019-GC40",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-21",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1787000",
+      "entity": "GS Mortgage Securities Trust 2019-GC42",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-21",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1789954",
+      "entity": "GS Mortgage Securities Trust 2019-GSA1",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-21",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1798388",
+      "entity": "GS Mortgage Securities Trust 2020-GC45",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-22",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1810050",
+      "entity": "GS Mortgage Securities Trust 2020-GC47",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-21",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1833522",
+      "entity": "GS Mortgage Securities Trust 2020-GSA2",
+      "filings": 11,
+      "first": "2025-07-23",
+      "last": "2026-05-21",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2066712",
+      "entity": "Harley Davidson Motorcycle Trust 2025-A",
+      "filings": 11,
+      "first": "2025-07-22",
+      "last": "2026-05-21",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1921031",
+      "entity": "Harley-Davidson Motorcycle Trust 2022-A",
+      "filings": 11,
+      "first": "2025-07-22",
+      "last": "2026-05-21",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1963533",
+      "entity": "Harley-Davidson Motorcycle Trust 2023-A",
+      "filings": 11,
+      "first": "2025-07-22",
+      "last": "2026-05-21",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1989332",
+      "entity": "Harley-Davidson Motorcycle Trust 2023-B",
+      "filings": 11,
+      "first": "2025-07-22",
+      "last": "2026-05-21",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2017611",
+      "entity": "Harley-Davidson Motorcycle Trust 2024-A",
+      "filings": 11,
+      "first": "2025-07-22",
+      "last": "2026-05-21",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2034427",
+      "entity": "Harley-Davidson Motorcycle Trust 2024-B",
+      "filings": 11,
+      "first": "2025-07-22",
+      "last": "2026-05-21",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1763501",
+      "entity": "JPMCC Commercial Mortgage Securities Trust 2019-COR4",
+      "filings": 11,
+      "first": "2025-07-22",
+      "last": "2026-05-20",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1974587",
+      "entity": "MSWF Commercial Mortgage Trust 2023-1",
+      "filings": 11,
+      "first": "2025-07-02",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1702746",
+      "entity": "Morgan Stanley Bank of America Merrill Lynch Trust 2017-C33",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2056713",
+      "entity": "Morgan Stanley Bank of America Merrill Lynch Trust 2025-5C1",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1705163",
+      "entity": "Morgan Stanley Capital I Trust 2017-H1",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1723306",
+      "entity": "Morgan Stanley Capital I Trust 2017-HR2",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1742383",
+      "entity": "Morgan Stanley Capital I Trust 2018-H3",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1758882",
+      "entity": "Morgan Stanley Capital I Trust 2018-H4",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1751743",
+      "entity": "Morgan Stanley Capital I Trust 2018-L1",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1773339",
+      "entity": "Morgan Stanley Capital I Trust 2019-H6",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1778749",
+      "entity": "Morgan Stanley Capital I Trust 2019-H7",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1766660",
+      "entity": "Morgan Stanley Capital I Trust 2019-L2",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1791295",
+      "entity": "Morgan Stanley Capital I Trust 2019-L3",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1816861",
+      "entity": "Morgan Stanley Capital I Trust 2020-HR8",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1799463",
+      "entity": "Morgan Stanley Capital I Trust 2020-L4",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1856967",
+      "entity": "Morgan Stanley Capital I Trust 2021-L5",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1866493",
+      "entity": "Morgan Stanley Capital I Trust 2021-L6",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1883246",
+      "entity": "Morgan Stanley Capital I Trust 2021-L7",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1912724",
+      "entity": "Morgan Stanley Capital I Trust 2022-L8",
+      "filings": 11,
+      "first": "2025-07-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "850779",
+      "entity": "WELLS FARGO COMMERCIAL MORTGAGE SECURITIES INC",
+      "filings": 11,
+      "first": "2025-07-08",
+      "last": "2026-05-15",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1890702",
+      "entity": "3650R 2021-PF1 Commercial Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-28",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1948175",
+      "entity": "3650R 2022-PF2 Commercial Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1698685",
+      "entity": "BANK 2017-BNK4",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1710261",
+      "entity": "BANK 2017-BNK6",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1714679",
+      "entity": "BANK 2017-BNK7",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1721373",
+      "entity": "BANK 2017-BNK9",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1728085",
+      "entity": "BANK 2018-BNK10",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1739423",
+      "entity": "BANK 2018-BNK12",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1744707",
+      "entity": "BANK 2018-BNK13",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1756271",
+      "entity": "BANK 2018-BNK15",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1763333",
+      "entity": "BANK 2019-BNK16",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1774962",
+      "entity": "BANK 2019-BNK18",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1780859",
+      "entity": "BANK 2019-BNK19",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1787490",
+      "entity": "BANK 2019-BNK21",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1789307",
+      "entity": "BANK 2019-BNK22",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1793165",
+      "entity": "BANK 2019-BNK24",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1797056",
+      "entity": "BANK 2020-BNK25",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1806944",
+      "entity": "BANK 2020-BNK27",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1822166",
+      "entity": "BANK 2020-BNK28",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1832874",
+      "entity": "BANK 2020-BNK30",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1840121",
+      "entity": "BANK 2021-BNK31",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1858865",
+      "entity": "BANK 2021-BNK33",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1863688",
+      "entity": "BANK 2021-BNK34",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1880921",
+      "entity": "BANK 2021-BNK36",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1889297",
+      "entity": "BANK 2021-BNK37",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1902565",
+      "entity": "BANK 2022-BNK39",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1907569",
+      "entity": "BANK 2022-BNK40",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1926900",
+      "entity": "BANK 2022-BNK42",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1937096",
+      "entity": "BANK 2022-BNK43",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1958501",
+      "entity": "BANK 2023-BNK45",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1984262",
+      "entity": "BANK 2023-BNK46",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2023106",
+      "entity": "BANK 2024-BNK47",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2058145",
+      "entity": "BANK 2025-BNK49",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2062966",
+      "entity": "BANK 2025-BNK50",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1967945",
+      "entity": "BANK5 2023-5YR1",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1991524",
+      "entity": "BANK5 2023-5YR3",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1996001",
+      "entity": "BANK5 2023-5YR4",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2037111",
+      "entity": "BANK5 2024-5YR10",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2044491",
+      "entity": "BANK5 2024-5YR12",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2012481",
+      "entity": "BANK5 2024-5YR8",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2032772",
+      "entity": "BANK5 2024-5YR9",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2047638",
+      "entity": "BANK5 2025-5YR13",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2059498",
+      "entity": "BANK5 2025-5YR14",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2017898",
+      "entity": "BANK5 Trust 2024-5YR6",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1981769",
+      "entity": "BBCMS 2023-C20",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1696707",
+      "entity": "BBCMS Mortgage Trust 2017-C1",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1754913",
+      "entity": "BBCMS Mortgage Trust 2018-C2",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1772527",
+      "entity": "BBCMS Mortgage Trust 2019-C3",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1780131",
+      "entity": "BBCMS Mortgage Trust 2019-C4",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1790441",
+      "entity": "BBCMS Mortgage Trust 2019-C5",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1797679",
+      "entity": "BBCMS Mortgage Trust 2020-C6",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1812604",
+      "entity": "BBCMS Mortgage Trust 2020-C7",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1823722",
+      "entity": "BBCMS Mortgage Trust 2020-C8",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1864196",
+      "entity": "BBCMS Mortgage Trust 2021-C10",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1881326",
+      "entity": "BBCMS Mortgage Trust 2021-C11",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1891818",
+      "entity": "BBCMS Mortgage Trust 2021-C12",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1843823",
+      "entity": "BBCMS Mortgage Trust 2021-C9",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1901814",
+      "entity": "BBCMS Mortgage Trust 2022-C14",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1913593",
+      "entity": "BBCMS Mortgage Trust 2022-C15",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1924780",
+      "entity": "BBCMS Mortgage Trust 2022-C16",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1937985",
+      "entity": "BBCMS Mortgage Trust 2022-C17",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1950140",
+      "entity": "BBCMS Mortgage Trust 2022-C18",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1998392",
+      "entity": "BBCMS Mortgage Trust 2023-5C23",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1966434",
+      "entity": "BBCMS Mortgage Trust 2023-C19",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1985684",
+      "entity": "BBCMS Mortgage Trust 2023-C21",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1994342",
+      "entity": "BBCMS Mortgage Trust 2023-C22",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2013825",
+      "entity": "BBCMS Mortgage Trust 2024-5C25",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2022685",
+      "entity": "BBCMS Mortgage Trust 2024-5C27",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2034721",
+      "entity": "BBCMS Mortgage Trust 2024-5C29",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2044180",
+      "entity": "BBCMS Mortgage Trust 2024-5C31",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2006370",
+      "entity": "BBCMS Mortgage Trust 2024-C24",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2020017",
+      "entity": "BBCMS Mortgage Trust 2024-C26",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2030072",
+      "entity": "BBCMS Mortgage Trust 2024-C28",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2039612",
+      "entity": "BBCMS Mortgage Trust 2024-C30",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2055003",
+      "entity": "BBCMS Mortgage Trust 2025-5C33",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2061325",
+      "entity": "BBCMS Mortgage Trust 2025-5C34",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2049300",
+      "entity": "BBCMS Mortgage Trust 2025-C32",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2074653",
+      "entity": "BBCMS Mortgage Trust 2025-C35",
+      "filings": 10,
+      "first": "2025-07-07",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1728339",
+      "entity": "BENCHMARK 2018-B2 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1781089",
+      "entity": "BENCHMARK 2019-B12 MORTGAGE TRUST",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-30",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1793651",
+      "entity": "BENCHMARK 2019-B15 MORTGAGE TRUST",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-30",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1764759",
+      "entity": "BENCHMARK 2019-B9 MORTGAGE TRUST",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-30",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1821946",
+      "entity": "BENCHMARK 2020-B19 MORTGAGE TRUST",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-30",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1840644",
+      "entity": "BENCHMARK 2021-B23 MORTGAGE TRUST",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-30",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1862080",
+      "entity": "BENCHMARK 2021-B27 MORTGAGE TRUST",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-30",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1894714",
+      "entity": "BENCHMARK 2021-B31 MORTGAGE TRUST",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-30",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1921064",
+      "entity": "BENCHMARK 2022-B35 MORTGAGE TRUST",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1903688",
+      "entity": "BMO 2022-C1 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-05-01",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1932997",
+      "entity": "BMO 2022-C2 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-05-01",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1942599",
+      "entity": "BMO 2022-C3 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-05-01",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1984246",
+      "entity": "BMO 2023-5C1 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-05-01",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1994754",
+      "entity": "BMO 2023-5C2 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-05-01",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1957662",
+      "entity": "BMO 2023-C4 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-05-01",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1972920",
+      "entity": "BMO 2023-C5 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-05-01",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1987419",
+      "entity": "BMO 2023-C6 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-05-01",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1995500",
+      "entity": "BMO 2023-C7 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-05-01",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2006440",
+      "entity": "BMO 2024-5C3 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-05-01",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2016125",
+      "entity": "BMO 2024-5C4 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-05-01",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2027304",
+      "entity": "BMO 2024-5C5 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-05-01",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2034419",
+      "entity": "BMO 2024-5C6 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-05-01",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2038433",
+      "entity": "BMO 2024-5C7 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-05-01",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2044614",
+      "entity": "BMO 2024-5C8 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-05-01",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2038432",
+      "entity": "BMO 2024-C10 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-30",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2012263",
+      "entity": "BMO 2024-C8 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-30",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2024812",
+      "entity": "BMO 2024-C9 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-05-01",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2061936",
+      "entity": "BMO 2025-5C11 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-05-01",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2048804",
+      "entity": "BMO 2025-5C9 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-05-01",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2051421",
+      "entity": "BMO 2025-C11 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-05-01",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2061839",
+      "entity": "BMO 2025-C12 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-30",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1694649",
+      "entity": "Bank of America Merrill Lynch Commercial Mortgage Trust 2017",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1722194",
+      "entity": "Benchmark 2018-B1 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-28",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1740849",
+      "entity": "Benchmark 2018-B4 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-28",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1745529",
+      "entity": "Benchmark 2018-B5 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1757018",
+      "entity": "Benchmark 2018-B7 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-28",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1758901",
+      "entity": "Benchmark 2018-B8 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1766367",
+      "entity": "Benchmark 2019-B10 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1775756",
+      "entity": "Benchmark 2019-B11 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1785881",
+      "entity": "Benchmark 2019-B13 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1790013",
+      "entity": "Benchmark 2019-B14 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1797288",
+      "entity": "Benchmark 2020-B16 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-28",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1816147",
+      "entity": "Benchmark 2020-B18 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-28",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1824482",
+      "entity": "Benchmark 2020-B20 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1827183",
+      "entity": "Benchmark 2020-B21 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1833563",
+      "entity": "Benchmark 2020-B22 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1801338",
+      "entity": "Benchmark 2020-IG1 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1844998",
+      "entity": "Benchmark 2021-B24 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1851115",
+      "entity": "Benchmark 2021-B25 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1858289",
+      "entity": "Benchmark 2021-B26 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-28",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1871630",
+      "entity": "Benchmark 2021-B28 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1880187",
+      "entity": "Benchmark 2021-B29 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1885855",
+      "entity": "Benchmark 2021-B30 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-28",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1900454",
+      "entity": "Benchmark 2022-B32 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1907059",
+      "entity": "Benchmark 2022-B33 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1912509",
+      "entity": "Benchmark 2022-B34 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-28",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1927678",
+      "entity": "Benchmark 2022-B36 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1946375",
+      "entity": "Benchmark 2022-B37 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1966002",
+      "entity": "Benchmark 2023-B38 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-28",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1979859",
+      "entity": "Benchmark 2023-B39 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1991192",
+      "entity": "Benchmark 2023-B40 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1970781",
+      "entity": "Benchmark 2023-V2 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1982178",
+      "entity": "Benchmark 2023-V3 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1992084",
+      "entity": "Benchmark 2023-V4 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2034418",
+      "entity": "Benchmark 2024-V10 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-30",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2039535",
+      "entity": "Benchmark 2024-V11 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-28",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2044630",
+      "entity": "Benchmark 2024-V12 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2012265",
+      "entity": "Benchmark 2024-V6 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2016841",
+      "entity": "Benchmark 2024-V7 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2024274",
+      "entity": "Benchmark 2024-V8 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-28",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2030476",
+      "entity": "Benchmark 2024-V9 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2056663",
+      "entity": "Benchmark 2025-V14 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-28",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2060542",
+      "entity": "Benchmark 2025-V15 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1720748",
+      "entity": "CCUBS Commercial Mortgage Trust 2017-C1",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1710360",
+      "entity": "CD 2017-CD5 MORTGAGE TRUST",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-30",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1719959",
+      "entity": "CD 2017-CD6 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-21",
+      "last": "2026-04-20",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1746406",
+      "entity": "CD 2018-CD7 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-28",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1782003",
+      "entity": "CD 2019-CD8 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1771200",
+      "entity": "CF 2019-CF1 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-30",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1787001",
+      "entity": "CF 2019-CF2 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-30",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1793744",
+      "entity": "CF 2019-CF3 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-28",
+      "last": "2026-05-01",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1703075",
+      "entity": "CFCRE 2017-C8 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-28",
+      "last": "2026-05-01",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1713393",
+      "entity": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-B1",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-30",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1718304",
+      "entity": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-C4",
+      "filings": 10,
+      "first": "2025-07-24",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1715824",
+      "entity": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-P8",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-30",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1794303",
+      "entity": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-C7",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-30",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1800294",
+      "entity": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2020-GC46",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-30",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1792157",
+      "entity": "COMM 2019-GC44 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-28",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1924870",
+      "entity": "Citigroup Commercial Mortgage Trust 2022-GC48",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1752363",
+      "entity": "DBGS 2018-C1 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-28",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1818254",
+      "entity": "DBJPM 2020-C9 Mortgage Trust",
+      "filings": 10,
+      "first": "2025-07-28",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1405332",
+      "entity": "Fifth Third Holdings Funding, LLC",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1895116",
+      "entity": "GS Mortgage Securities Trust 2021-GSA3",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1689111",
+      "entity": "JPMCC Commercial Mortgage Securities Trust 2016-JP4",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1695154",
+      "entity": "JPMCC Commercial Mortgage Securities Trust 2017-JP5",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1701638",
+      "entity": "JPMCC Commercial Mortgage Securities Trust 2017-JP6",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1709967",
+      "entity": "JPMCC Commercial Mortgage Securities Trust 2017-JP7",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1774801",
+      "entity": "JPMCC Commercial Mortgage Securities Trust 2019-COR5",
+      "filings": 10,
+      "first": "2025-07-22",
+      "last": "2026-04-21",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1699099",
+      "entity": "JPMDB Commercial Mortgage Securities Trust 2017-C5",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1716186",
+      "entity": "JPMDB Commercial Mortgage Securities Trust 2017-C7",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1735646",
+      "entity": "JPMDB Commercial Mortgage Securities Trust 2018-C8",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1792158",
+      "entity": "JPMDB Commercial Mortgage Securities Trust 2019-COR6",
+      "filings": 10,
+      "first": "2025-07-22",
+      "last": "2026-04-21",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1814389",
+      "entity": "JPMDB Commercial Mortgage Securities Trust 2020-COR7",
+      "filings": 10,
+      "first": "2025-07-22",
+      "last": "2026-04-21",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2002215",
+      "entity": "MSWF Commercial Mortgage Trust 2023-2",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1690577",
+      "entity": "Morgan Stanley Bank of America Merrill Lynch Trust 2016-C32",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1715846",
+      "entity": "Morgan Stanley Bank of America Merrill Lynch Trust 2017-C34",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1706060",
+      "entity": "UBS Commercial Mortgage Trust 2017-C1",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1711142",
+      "entity": "UBS Commercial Mortgage Trust 2017-C2",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1713226",
+      "entity": "UBS Commercial Mortgage Trust 2017-C3",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1716263",
+      "entity": "UBS Commercial Mortgage Trust 2017-C4",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1719195",
+      "entity": "UBS Commercial Mortgage Trust 2017-C5",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1721905",
+      "entity": "UBS Commercial Mortgage Trust 2017-C6",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1724177",
+      "entity": "UBS Commercial Mortgage Trust 2017-C7",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1736862",
+      "entity": "UBS Commercial Mortgage Trust 2018-C10",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1740040",
+      "entity": "UBS Commercial Mortgage Trust 2018-C11",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1744982",
+      "entity": "UBS Commercial Mortgage Trust 2018-C12",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1749360",
+      "entity": "UBS Commercial Mortgage Trust 2018-C13",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1758292",
+      "entity": "UBS Commercial Mortgage Trust 2018-C14",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1760337",
+      "entity": "UBS Commercial Mortgage Trust 2018-C15",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1727836",
+      "entity": "UBS Commercial Mortgage Trust 2018-C8",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1731058",
+      "entity": "UBS Commercial Mortgage Trust 2018-C9",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1769322",
+      "entity": "UBS Commercial Mortgage Trust 2019-C16",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1785812",
+      "entity": "UBS Commercial Mortgage Trust 2019-C17",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1793856",
+      "entity": "UBS Commercial Mortgage Trust 2019-C18",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1851817",
+      "entity": "WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C59",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1867467",
+      "entity": "WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C60",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1688957",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2016-C37",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1707817",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2017-C38",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1710798",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2017-C39",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1716187",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2017-C40",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1719199",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2017-C41",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1723291",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2017-C42",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1699462",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2017-RB1",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1695924",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2017-RC1",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1729832",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2018-C43",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1736659",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2018-C44",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1741690",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2018-C45",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1748940",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2018-C46",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1753233",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2018-C47",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1757928",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2018-C48",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1763001",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2019-C49",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1770572",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2019-C50",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1776721",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2019-C51",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1780678",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2019-C52",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1789356",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2019-C53",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1791239",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2019-C54",
+      "filings": 10,
+      "first": "2025-07-30",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1799385",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2020-C55",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1803858",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2020-C56",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1818654",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2020-C57",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1827054",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2020-C58",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1891774",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2021-C61",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1916018",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2022-C62",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2028411",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2024-5C1",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2039768",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2024-5C2",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2029929",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2024-C63",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2047317",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2025-5C3",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2063020",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2025-5C4",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2063021",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2025-5C5",
+      "filings": 10,
+      "first": "2025-07-08",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2053102",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2025-C64",
+      "filings": 10,
+      "first": "2025-07-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2071746",
+      "entity": "BANK5 2025-5YR15",
+      "filings": 9,
+      "first": "2025-08-29",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2078775",
+      "entity": "BANK5 2025-5YR16",
+      "filings": 9,
+      "first": "2025-08-05",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2076111",
+      "entity": "BBCMS Mortgage Trust 2025-5C36",
+      "filings": 9,
+      "first": "2025-07-15",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2080258",
+      "entity": "Benchmark 2025-B41 Mortgage Trust",
+      "filings": 9,
+      "first": "2025-08-11",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2060845",
+      "entity": "Benchmark 2025-V16 Mortgage Trust",
+      "filings": 9,
+      "first": "2025-07-17",
+      "last": "2026-04-30",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2067195",
+      "entity": "Morgan Stanley Bank of America Merrill Lynch Trust 2025-C35",
+      "filings": 9,
+      "first": "2025-07-14",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2077702",
+      "entity": "BBCMS Mortgage Trust 2025-5C37",
+      "filings": 8,
+      "first": "2025-09-02",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2063065",
+      "entity": "Benchmark 2025-V17 Mortgage Trust",
+      "filings": 8,
+      "first": "2025-09-08",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1654238",
+      "entity": "EFCAR, LLC",
+      "filings": 8,
+      "first": "2025-07-16",
+      "last": "2026-05-13",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2084969",
+      "entity": "BANK5 2025-5YR17",
+      "filings": 7,
+      "first": "2025-09-23",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2061934",
+      "entity": "BMO 2025-5C12 Mortgage Trust",
+      "filings": 7,
+      "first": "2025-09-15",
+      "last": "2026-05-01",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2061838",
+      "entity": "BMO 2025-C13 Mortgage Trust",
+      "filings": 7,
+      "first": "2025-09-22",
+      "last": "2026-04-30",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1541480",
+      "entity": "Barclays Commercial Mortgage Securities LLC",
+      "filings": 7,
+      "first": "2025-07-07",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2089470",
+      "entity": "Benchmark 2025-V18 Mortgage Trust",
+      "filings": 7,
+      "first": "2025-10-07",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2077898",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2025-5C6",
+      "filings": 7,
+      "first": "2025-09-17",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2086308",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2025-C65",
+      "filings": 7,
+      "first": "2025-09-30",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1347185",
+      "entity": "AFS SENSUB CORP.",
+      "filings": 6,
+      "first": "2025-07-02",
+      "last": "2026-04-02",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2091664",
+      "entity": "BBCMS Mortgage Trust 2025-5C38",
+      "filings": 6,
+      "first": "2025-11-03",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2091562",
+      "entity": "Morgan Stanley Bank of America Merrill Lynch Trust 2025-5C2",
+      "filings": 6,
+      "first": "2025-10-21",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2093119",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2025-5C7",
+      "filings": 6,
+      "first": "2025-12-01",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2098047",
+      "entity": "BANK 2025-BNK51",
+      "filings": 5,
+      "first": "2025-12-08",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2096187",
+      "entity": "BANK5 2025-5YR18",
+      "filings": 5,
+      "first": "2025-11-13",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2098810",
+      "entity": "BANK5 2025-5YR19",
+      "filings": 5,
+      "first": "2025-12-04",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2097938",
+      "entity": "BBCMS Mortgage Trust 2025-C39",
+      "filings": 5,
+      "first": "2025-12-03",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2061933",
+      "entity": "BMO 2025-5C13 Mortgage Trust",
+      "filings": 5,
+      "first": "2025-12-12",
+      "last": "2026-05-01",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2093117",
+      "entity": "Benchmark 2025-V19 Mortgage Trust",
+      "filings": 5,
+      "first": "2025-12-03",
+      "last": "2026-04-30",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1861132",
+      "entity": "BMO Commercial Mortgage Securities LLC",
+      "filings": 5,
+      "first": "2025-09-15",
+      "last": "2026-03-03",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1129987",
+      "entity": "FORD CREDIT AUTO RECEIVABLES TWO LLC",
+      "filings": 5,
+      "first": "2025-09-17",
+      "last": "2026-03-11",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1126530",
+      "entity": "BMW AUTO LEASING LLC",
+      "filings": 4,
+      "first": "2025-09-30",
+      "last": "2026-04-08",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1258361",
+      "entity": "CITIGROUP COMMERCIAL MORTGAGE SECURITIES INC",
+      "filings": 4,
+      "first": "2025-07-17",
+      "last": "2026-05-04",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1770373",
+      "entity": "Carvana Receivables Depositor LLC",
+      "filings": 4,
+      "first": "2025-09-10",
+      "last": "2026-05-13",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1872446",
+      "entity": "Harley-Davidson Motorcycle Trust 2021-B",
+      "filings": 4,
+      "first": "2025-07-22",
+      "last": "2025-10-23",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2104049",
+      "entity": "BANK5 2026-5YR20",
+      "filings": 3,
+      "first": "2026-02-02",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2104401",
+      "entity": "BBCMS Mortgage Trust 2026-5C40",
+      "filings": 3,
+      "first": "2026-01-16",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2061932",
+      "entity": "BMO 2026-C14 Mortgage Trust",
+      "filings": 3,
+      "first": "2026-01-21",
+      "last": "2026-04-30",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2106400",
+      "entity": "Benchmark 2026-V20 Mortgage Trust",
+      "filings": 3,
+      "first": "2026-01-26",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1631055",
+      "entity": "GMF Leasing LLC",
+      "filings": 3,
+      "first": "2025-07-28",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1013611",
+      "entity": "JP MORGAN CHASE COMMERCIAL MORTGAGE SECURITIES CORP",
+      "filings": 3,
+      "first": "2025-09-23",
+      "last": "2026-05-18",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1005007",
+      "entity": "Banc of America Merrill Lynch Commercial Mortgage Inc.",
+      "filings": 3,
+      "first": "2025-07-14",
+      "last": "2026-02-02",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1013454",
+      "entity": "DEUTSCHE MORTGAGE & ASSET RECEIVING CORP",
+      "filings": 3,
+      "first": "2025-09-08",
+      "last": "2026-02-18",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1004158",
+      "entity": "GS MORTGAGE SECURITIES CORP II",
+      "filings": 3,
+      "first": "2025-08-11",
+      "last": "2026-02-25",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2063015",
+      "entity": "BMO 2026-5C14 Mortgage Trust",
+      "filings": 2,
+      "first": "2026-03-03",
+      "last": "2026-05-01",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2110410",
+      "entity": "Benchmark 2026-B42 Mortgage Trust",
+      "filings": 2,
+      "first": "2026-02-18",
+      "last": "2026-04-28",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2109998",
+      "entity": "Benchmark 2026-V21 Mortgage Trust",
+      "filings": 2,
+      "first": "2026-02-25",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2107796",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2026-5C8",
+      "filings": 2,
+      "first": "2026-02-12",
+      "last": "2026-04-29",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "1547361",
+      "entity": "Morgan Stanley Capital I Inc.",
+      "filings": 2,
+      "first": "2025-10-21",
+      "last": "2025-12-04",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2134743",
+      "entity": "BANK5 2026-5YR22",
+      "filings": 1,
+      "first": "2026-05-15",
+      "last": "2026-05-15",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2130435",
+      "entity": "BBCMS Mortgage Trust 2026-5C41",
+      "filings": 1,
+      "first": "2026-04-27",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2121298",
+      "entity": "Benchmark 2026-B43 Mortgage Trust",
+      "filings": 1,
+      "first": "2026-04-27",
+      "last": "2026-04-27",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2126766",
+      "entity": "Benchmark 2026-V22 Mortgage Trust",
+      "filings": 1,
+      "first": "2026-05-04",
+      "last": "2026-05-04",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2134864",
+      "entity": "JPMF1 Multifamily Mortgage Trust 2026-FX1",
+      "filings": 1,
+      "first": "2026-05-18",
+      "last": "2026-05-18",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2133003",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2026-5C9",
+      "filings": 1,
+      "first": "2026-05-05",
+      "last": "2026-05-05",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2116726",
+      "entity": "BANK5 2026-5YR21",
+      "filings": 1,
+      "first": "2026-03-20",
+      "last": "2026-03-20",
+      "sponsor": "",
+      "product": ""
+    },
+    {
+      "cik": "2109197",
+      "entity": "Wells Fargo Commercial Mortgage Trust 2026-C66",
+      "filings": 1,
+      "first": "2026-03-23",
+      "last": "2026-03-23",
+      "sponsor": "",
+      "product": ""
+    }
+  ],
+  "sponsor_rollup": {
+    "Ally": {
+      "trusts": 8,
+      "filings": 76,
+      "products": [
+        "auto loan"
+      ]
+    },
+    "BMW": {
+      "trusts": 10,
+      "filings": 91,
+      "products": [
+        "auto lease",
+        "auto loan"
+      ]
+    },
+    "Capital One": {
+      "trusts": 8,
+      "filings": 130,
+      "products": [
+        "auto loan"
+      ]
+    },
+    "CarMax": {
+      "trusts": 24,
+      "filings": 226,
+      "products": [
+        "auto loan"
+      ]
+    },
+    "Carvana": {
+      "trusts": 21,
+      "filings": 201,
+      "products": [
+        "auto loan"
+      ]
+    },
+    "DriveTime / Bridgecrest": {
+      "trusts": 11,
+      "filings": 106,
+      "products": [
+        "auto loan"
+      ]
+    },
+    "Exeter": {
+      "trusts": 31,
+      "filings": 273,
+      "products": [
+        "auto loan"
+      ]
+    },
+    "Fifth Third": {
+      "trusts": 1,
+      "filings": 10,
+      "products": [
+        "auto loan"
+      ]
+    },
+    "Ford": {
+      "trusts": 23,
+      "filings": 214,
+      "products": [
+        "auto lease",
+        "auto loan"
+      ]
+    },
+    "GM Financial": {
+      "trusts": 31,
+      "filings": 277,
+      "products": [
+        "auto lease",
+        "auto loan"
+      ]
+    },
+    "GM Financial (AmeriCredit)": {
+      "trusts": 7,
+      "filings": 73,
+      "products": [
+        "auto loan"
+      ]
+    },
+    "Honda": {
+      "trusts": 17,
+      "filings": 302,
+      "products": [
+        "auto loan"
+      ]
+    },
+    "Hyundai": {
+      "trusts": 17,
+      "filings": 167,
+      "products": [
+        "auto loan"
+      ]
+    },
+    "Mercedes-Benz": {
+      "trusts": 13,
+      "filings": 117,
+      "products": [
+        "auto lease",
+        "auto loan"
+      ]
+    },
+    "Nissan": {
+      "trusts": 18,
+      "filings": 294,
+      "products": [
+        "auto lease",
+        "auto loan"
+      ]
+    },
+    "Santander Consumer": {
+      "trusts": 35,
+      "filings": 634,
+      "products": [
+        "auto loan"
+      ]
+    },
+    "Toyota": {
+      "trusts": 22,
+      "filings": 196,
+      "products": [
+        "auto loan"
+      ]
+    },
+    "Volkswagen": {
+      "trusts": 12,
+      "filings": 192,
+      "products": [
+        "auto lease",
+        "auto loan"
+      ]
+    },
+    "World Omni": {
+      "trusts": 28,
+      "filings": 419,
+      "products": [
+        "auto lease",
+        "auto loan"
+      ]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+# Local outputs - bulk data lives in OneDrive, not in this repo
+edgar_abs_ee/
+edgar_downloads/
+*.xml
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db
+*.bak
